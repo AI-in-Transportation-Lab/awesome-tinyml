@@ -33,7 +33,7 @@ Whether you're designing deep learning models for microcontrollers, optimizing i
 - [June 21, 2025]: Preprint is now available in [arXiv](https://arxiv.org/abs/2506.18927).
 
 ## Last Updated
-December 11, 2026 at 01:20:19 PM UTC
+December 12, 2026 at 01:25:31 PM UTC
 
 
 ## Theorem
