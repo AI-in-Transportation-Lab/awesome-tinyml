@@ -33,7 +33,7 @@ Whether you're designing deep learning models for microcontrollers, optimizing i
 - [June 21, 2025]: Preprint is now available in [arXiv](https://arxiv.org/abs/2506.18927).
 
 ## Last Updated
-December 13, 2026 at 11:21:03 AM UTC
+December 14, 2026 at 12:04:05 PM UTC
 
 
 ## Theorem
@@ -42,7 +42,7 @@ December 13, 2026 at 11:21:03 AM UTC
   [He, Warden, et al., 2020 – arXiv:2010.08678](https://arxiv.org/abs/2010.08678)
   *Presents the architecture and design of TensorFlow Lite Micro for microcontrollers and resource-constrained systems.*
 
-## Papers (84)
+## Papers (85)
 - [Wake Vision: A Tailored Dataset and Benchmark Suite for TinyML Computer Vision Applications](https://arxiv.org/abs/2405.00892)
 - [Integration of TinyML and LargeML: A Survey of 6G and Beyond](https://arxiv.org/abs/2505.15854)
 - [msf-CNN: Patch-based Multi-Stage Fusion with Convolutional Neural Networks for TinyML](https://arxiv.org/abs/2505.11483)
@@ -127,6 +127,7 @@ December 13, 2026 at 11:21:03 AM UTC
 - [Edge AI and TinyML for Resource-Constrained Agriculture: Hardware Platforms, Model Optimization, and Deployment Strategies](https://arxiv.org/abs/2603.15085)
 - [Energy Measurement and Optimization of TinyML in Resource-Constrained Embedded Systems: A Systematic Mapping Study](https://arxiv.org/abs/2611.07264)
 - [Towards Tiny Autonomic Computing: Challenges, Enablers, and Open Research Directions](https://arxiv.org/abs/2612.07995)
+- [TinyML: Applications, Algorithms, Co-design and Implementations](https://arxiv.org/abs/2612.17399)
 
 
 ## Library
